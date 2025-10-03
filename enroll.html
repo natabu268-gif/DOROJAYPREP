@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enrollment - Dorojay Preparatory & JHS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("showing");
+}
+</script>
+
+<body>
+  <!-- Header -->
+  <header>
+  <div class="logo">
+    <img src="do logo.jpg" alt="School Logo">
+    <span><b>DOROJAY PREPARATORY AND JUNIOR HIGH SCHOOL</b></span>
+  </div>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <nav>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="announcements.html">Announcements</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="enroll.html" class="active">Enroll</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+
+  <!-- Hero Section -->
+  <section class="hero enroll-hero">
+    <div class="overlay">
+      <h1><b>Admissions & Enrollment</b></h1>
+      <p><b>Enroll your ward today from Creche to Basic 9</b></p>
+    </div>
+  </section>
+
+  <!-- Enrollment Form -->
+  <section class="content">
+    <h2><b>Enrollment Form</b></h2>
+    <form action="https://formspree.io/f/xanpjkvr" method="POST">
+      <table class="enroll-table">
+        <tr>
+          <td><b>Full Name:</b></td>
+          <td><input type="text" name="Full Name" required></td>
+        </tr>
+        <tr>
+          <td><b>Date of Birth:</b></td>
+          <td><input type="date" name="Date of Birth" required></td>
+        </tr>
+        <tr>
+          <td><b>Class Applying For:</b></td>
+          <td>
+            <select name="Class" required>
+              <option value="">-- Select Class --</option>
+              <option>Creche</option>
+              <option>Nursery 1</option>
+              <option>Nursery 2</option>
+              <option>KG 1</option>
+              <option>KG 2</option>
+              <option>Basic 1</option>
+              <option>Basic 2</option>
+              <option>Basic 3</option>
+              <option>Basic 4</option>
+              <option>Basic 5</option>
+              <option>Basic 6</option>
+              <option>Basic 7 (JHS 1)</option>
+              <option>Basic 8 (JHS 2)</option>
+              <option>Basic 9 (JHS 3)</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><b>Parent/Guardian Name:</b></td>
+          <td><input type="text" name="Parent/Guardian" required></td>
+        </tr>
+        <tr>
+          <td><b>Phone Number:</b></td>
+          <td><input type="tel" name="Phone Number" required></td>
+        </tr>
+        <tr>
+          <td><b>Email:</b></td>
+          <td><input type="email" name="Email"></td>
+        </tr>
+        <tr>
+          <td><b>Address:</b></td>
+          <td><textarea name="Address" rows="3"></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align:center;">
+            <button type="submit" class="btn">Submit Application</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><b>&copy; 2025 Dorojay Preparatory & JHS. All Rights Reserved.</b></p>
+  </footer>
+</body>
+</html>

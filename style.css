@@ -1,0 +1,403 @@
+:root{
+  --light-blue: #4aa3df;
+  --blue-strong: #2b87c9;
+  --grey-bg: #f3f6f8;
+  --muted: #6b7280;
+  --white: #ffffff;
+  --card-shadow: 0 8px 20px rgba(14,30,37,0.08);
+  --max-width: 1100px;
+}
+
+/* Reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background:var(--grey-bg);
+  color:var(--blue-strong);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-weight:600; /* make body text bold/visible */
+  line-height:1.45;
+}
+
+/* Container */
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{background:linear-gradient(90deg,var(--light-blue),#7ec8ff);position:sticky;top:0;z-index:50;box-shadow:0 3px 12px rgba(0,0,0,0.08)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;max-width:var(--max-width);margin:0 auto;padding:12px 20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)}
+.logo-img{height:46px;width:46px;object-fit:cover;border-radius:8px;border:2px solid rgba(255,255,255,0.15)}
+.brand-text{font-size:1.05rem;font-weight:800;color:var(--white);text-shadow:0 1px 0 rgba(0,0,0,0.08)}
+
+/* Nav */
+.nav{display:flex;align-items:center;gap:12px}
+.menu{list-style:none;display:flex;gap:12px}
+.menu li a{display:inline-block;padding:8px 12px;border-radius:8px;color:var(--white);text-decoration:none;font-weight:700}
+.menu li a.active, .menu li a:hover{background:rgba(255,255,255,0.12);box-shadow:inset 0 -4px 0 rgba(255,255,255,0.03)}
+.menu-toggle{display:none;background:transparent;border:none;color:var(--white);font-size:24px}
+
+/* Hero generic */
+.hero{display:flex;align-items:center;justify-content:center;min-height:50vh;color:var(--white);text-align:center;padding:40px 20px}
+.hero .hero-content{max-width:960px}
+.hero h1{font-size:2.3rem;margin-bottom:8px;font-weight:900}
+.lead{font-size:1.05rem;opacity:0.95;font-weight:700}
+
+/* Page-specific colorful heroes (keeps light-blue + grey base but adds color) */
+.home-hero{background:linear-gradient(to right, rgba(74,163,223,0.95), rgba(124,200,255,0.9));}
+.about-hero{background:linear-gradient(135deg, rgba(126,200,255,0.95), rgba(230,245,255,0.95)); color:var(--blue-strong)}
+.news-hero{background:linear-gradient(135deg, rgba(79,201,180,0.95), rgba(200,245,225,0.95)); color:var(--blue-strong)}
+.announcements-hero{background:linear-gradient(135deg, rgba(255,180,100,0.95), rgba(255,235,200,0.95)); color:var(--blue-strong)}
+.gallery-hero{background:linear-gradient(135deg, rgba(160,120,210,0.95), rgba(230,210,245,0.95)); color:var(--white)}
+.enroll-hero{background:linear-gradient(135deg, rgba(40,60,120,0.95), rgba(90,120,200,0.95));}
+.contact-hero{background:linear-gradient(135deg, rgba(85,200,200,0.95), rgba(210,245,245,0.95)); color:var(--blue-strong)}
+
+/* Hero button */
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:800}
+.primary-btn{background:var(--blue-strong);color:#fff;box-shadow:0 8px 20px rgba(43,135,201,0.18)}
+
+/* Sections */
+.section{padding:40px 0}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--white);padding:20px;border-radius:12px;box-shadow:var(--card-shadow);font-weight:700}
+.card h3{font-size:1.05rem;margin-bottom:8px}
+
+/* About layout */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.about-image img{width:100%;border-radius:12px;box-shadow:var(--card-shadow)}
+.about-text h2{font-size:1.05rem;margin:12px 0}
+
+/* values */
+.values-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;list-style:none;padding:0}
+.values-list li{background:linear-gradient(90deg,#fff,#f7fbff);padding:10px;border-radius:8px;text-align:center;font-weight:800;box-shadow:0 3px 10px rgba(0,0,0,0.04)}
+
+/* News grid */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.news-card{background:var(--white);padding:18px;border-radius:12px;box-shadow:var(--card-shadow);font-weight:700}
+.news-card time{display:block;margin-bottom:8px;color:var(--muted);font-weight:600}
+
+/* Announcements */
+.announcement-list .announcement{background:var(--white);padding:14px;border-radius:10px;margin-bottom:12px;box-shadow:var(--card-shadow);font-weight:700}
+
+/* Gallery slideshow */
+.slideshow-container{position:relative;max-width:1000px;margin:20px auto}
+.slide{display:none}
+.slide img{width:100%;height:auto;border-radius:10px;box-shadow:var(--card-shadow)}
+.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.45);color:#fff;border:none;padding:10px 12px;border-radius:50%;font-size:22px;cursor:pointer}
+.prev{left:12px}.next{right:12px}
+.dots{text-align:center;margin-top:12px}
+.dot{height:12px;width:12px;margin:0 6px;display:inline-block;border-radius:50%;background:#cfcfcf;cursor:pointer}
+.dot.active{background:var(--blue-strong)}
+
+/* Forms & enroll */
+.enroll-grid{display:grid;grid-template-columns:1fr 420px;gap:24px}
+.enroll-form form{display:flex;flex-direction:column;gap:10px}
+.enroll-form input,.enroll-form select,.enroll-form textarea{padding:10px;border-radius:8px;border:1px solid #d7e6f4;font-weight:700}
+.enroll-form button{padding:12px;border-radius:10px;border:none;font-weight:900}
+
+/* Contact grid */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.contact-card{background:var(--white);padding:18px;border-radius:12px;box-shadow:var(--card-shadow);font-weight:700}
+
+/* Footer */
+.site-footer{background:#d6dbe0;padding:18px 0;margin-top:30px}
+.footer-inner{text-align:center;font-weight:800;color:#08263f}
+
+/* Helpers */
+.link{color:var(--blue-strong);font-weight:800;text-decoration:underline}
+.small-note{font-size:0.9rem;color:var(--muted);margin-top:8px;font-weight:700}
+
+/* Responsive */
+@media (max-width: 900px){
+  .about-grid{grid-template-columns:1fr}
+  .enroll-grid{grid-template-columns:1fr}
+  .menu{display:none;position:absolute;right:12px;top:62px;background:linear-gradient(180deg,var(--light-blue),#7ec8ff);padding:12px;border-radius:10px;flex-direction:column;width:210px}
+  .menu.show{display:flex}
+  .menu li{margin:6px 0}
+  .menu-toggle{display:block}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.6rem}
+  .brand-text{display:none}
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #4a90e2, #6ea8dc);
+  padding: 15px 30px;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+header .logo img {
+  height: 55px;
+  width: auto;
+  margin-right: 12px;
+  border-radius: 6px;
+}
+
+nav ul {
+  display: flex;
+  gap: 12px;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: #357abd;
+}
+
+/* Mobile menu */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #4a90e2;
+    padding: 15px;
+    position: absolute;
+    top: 70px;
+    left: 0;
+  }
+  nav ul.showing {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+    color: white;
+  }
+}
+/* =========================
+   ENROLLMENT FORM CENTERING
+========================= */
+.enroll-container {
+  max-width: 800px;
+  margin: 60px auto;   /* centers horizontally and adds vertical space */
+  padding: 25px;
+  background: linear-gradient(135deg, #e8f2fc, #ffffff);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center; /* center heading and button */
+}
+
+.enroll-container h2 {
+  margin-bottom: 20px;
+  color: #4a90e2;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.enroll-table {
+  margin: 0 auto;  /* centers the table horizontally */
+  width: 100%;
+  max-width: 700px;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #4a90e2;
+}
+.enroll-container h2 {
+  margin-bottom: 20px;
+  color: #4a90e2;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;   /* ✅ ensures caption is centered */
+}
+/* =========================
+   GLOBAL RESPONSIVE STYLES
+========================= */
+
+/* Make all text readable on mobile */
+body {
+  font-size: 16px;
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Container adjustments */
+section, .enroll-container {
+  padding: 20px;
+}
+
+/* Responsive table (Enrollment Page) */
+.enroll-table {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  overflow-x: auto;   /* scrolls horizontally on small screens */
+}
+
+/* Responsive footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* =========================
+   MEDIA QUERIES
+========================= */
+
+/* Tablets (portrait & small laptops) */
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* Phones */
+@media (max-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .logo span {
+    font-size: 18px;
+  }
+
+  .enroll-container {
+    margin: 30px 15px;
+    padding: 15px;
+  }
+
+  .enroll-table td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .enroll-table input,
+  .enroll-table select,
+  .enroll-table textarea {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .enroll-table button {
+    width: 100%;
+    padding: 12px;
+  }
+}
+
+/* Extra small devices (like very small phones) */
+@media (max-width: 480px) {
+  header .logo span {
+    font-size: 16px;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .enroll-container h2,
+  .enroll-table caption {
+    font-size: 20px;
+  }
+}
+/* =========================
+   CONTENT SPACING (AFTER HEADER)
+========================= */
+
+main, section {
+  margin: 30px auto;        /* reduced spacing */
+  padding: 20px;            /* balanced padding */
+  max-width: 1200px;        /* keeps sections neat on large screens */
+}
+
+section h1, section h2, section h3 {
+  margin-top: 0;            /* remove big top gaps */
+  margin-bottom: 15px;      /* smaller spacing below */
+  font-weight: bold;
+}
+
+/* Specific fix for pages like About, News, Announcements */
+.content {
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+/* Gallery images should not stretch too much */
+.gallery img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 10px auto;
+  display: block;
+}
+
+/* Enrollment container spacing */
+.enroll-container {
+  margin: 40px auto;        /* not too far from header */
+  padding: 20px;
+}
+/* Header logo text fix for mobile */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;           /* allow items to break onto new line */
+    padding: 12px 20px;
+  }
+
+  header .logo {
+    flex-direction: column;    /* stack logo image & text vertically */
+    align-items: flex-start;   /* align left */
+    text-align: left;
+  }
+
+  header .logo span {
+    font-size: 16px;           /* smaller but readable */
+    line-height: 1.2;
+    margin-top: 5px;
+    display: block;
+    color: white;
+    font-weight: bold;
+    white-space: normal;       /* allow wrapping */
+  }
+
+  .menu-toggle {
+    margin-left: auto;         /* push hamburger to the right */
+  }
+}

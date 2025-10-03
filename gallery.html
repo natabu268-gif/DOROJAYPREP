@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery — DOROJAY PREPARATORY AND JUNIOR HIGH SCHOOL &amp; JHS</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="do logo.jpg" alt="Logo" class="logo-img">
+        <span class="brand-text">DOROJAY PREPARATORY &amp; JUNIOR HIGH SCHOOL</span>
+      </a>
+      <nav class="nav">
+        <button id="menu-toggle" class="menu-toggle">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a class="active" href="gallery.html">Gallery</a></li>
+          <li><a href="enroll.html">Enroll</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero gallery-hero">
+      <div class="hero-content">
+        <h1>School Gallery</h1>
+        <p class="lead">Moments from school life</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="slideshow-container" aria-roledescription="carousel">
+          <!-- 10 slides -->
+          <div class="slide"><img src="do 1.jpg" alt="Gallery 1"></div>
+          <div class="slide"><img src="do 3.jpg" alt="Gallery 2"></div>
+          <div class="slide"><img src="do 4.jpg" alt="Gallery 3"></div>
+          <div class="slide"><img src="do 5.jpg" alt="Gallery 4"></div>
+          <div class="slide"><img src="do 6.jpg" alt="Gallery 5"></div>
+          <div class="slide"><img src="do 7.jpg" alt="Gallery 6"></div>
+          <div class="slide"><img src="do 8.jpg" alt="Gallery 7"></div>
+          <div class="slide"><img src="do 9.jpg" alt="Gallery 8"></div>
+          <div class="slide"><img src="do 10.jpg" alt="Gallery 9"></div>
+          <div class="slide"><img src="do 11.jpg" alt="Gallery 10"></div>
+          <div class="slide"><img src="do 12.jpg" alt="Gallery 10"></div>
+
+          <button class="prev" onclick="plusSlides(-1)" aria-label="Previous slide">&#10094;</button>
+          <button class="next" onclick="plusSlides(1)" aria-label="Next slide">&#10095;</button>
+        </div>
+
+        <div class="dots" id="dots">
+          <!-- dots will be created by script if missing -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Dorojay Preparatory &amp; JHS</p>
+    </div>
+  </footer>
+</body>
+</html>
